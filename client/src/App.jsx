@@ -6,6 +6,8 @@ import Home from "./pages/Home";
 import Clubs from "./pages/Clubs";
 import ManagePosts from "./pages/ManagePosts";
 import EventApproval from "./pages/EventApproval";
+import Profile from "./pages/Profile/Profile";
+
 
 
 function App() {
@@ -17,6 +19,7 @@ function App() {
           <Route path="/clubs" element={<Clubs />} />
           <Route path="/manage-posts" element={<ManagePosts />} />
           <Route path="/event-approval" element={<EventApproval />} />
+          <Route path="/profile" element={<Profile />} />
         </Routes>
       </DashboardLayout>
     </AuthProvider>
